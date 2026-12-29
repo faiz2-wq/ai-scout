@@ -1,0 +1,26 @@
+# Environment & secrets
+.env
+.env.local
+*.pem
+*.key
+
+# Python virtual environment & caches
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Local runtime data & logs
+data/
+logs/
+*.db
+*.sqlite3
+
+# IDE
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
